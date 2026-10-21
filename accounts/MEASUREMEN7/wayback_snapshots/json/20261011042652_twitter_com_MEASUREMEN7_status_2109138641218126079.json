@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2109135566457765965",
+    "created_at": "2026-10-11T04:26:52.000Z",
+    "display_text_range": [
+      10,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T05:26:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109138641218126079"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1519591038406512643",
+          "start": 0,
+          "username": "Dodot404"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109138641218126079",
+    "in_reply_to_user_id": "1519591038406512643",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109135566457765965",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dodot404 不是想死，只是不想痛苦的活着"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2109135566457765965",
+        "created_at": "2026-10-11T04:26:52.000Z",
+        "display_text_range": [
+          10,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:26:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109138641218126079"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1519591038406512643",
+              "start": 0,
+              "username": "Dodot404"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109138641218126079",
+        "in_reply_to_user_id": "1519591038406512643",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109135566457765965",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dodot404 不是想死，只是不想痛苦的活着"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1519591038406512643",
+        "conversation_id": "2109135566457765965",
+        "created_at": "2026-10-11T04:14:39.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:14:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109135566457765965"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109135566457765965",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "也许想死是因为想好好地活。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2109138641218126079",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 313,
+          "like_count": 45217,
+          "listed_count": 1,
+          "media_count": 208,
+          "tweet_count": 9961
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-28T08:15:24.000Z",
+        "description": "你不来找我，我就去报警。\n\n欢迎打扰～\n提问箱 https://t.co/OQS824o9Sf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/40478579/pix",
+                "end": 47,
+                "expanded_url": "https://ngl.link/40478579/pix",
+                "start": 24,
+                "url": "https://t.co/OQS824o9Sf"
+              }
+            ]
+          }
+        },
+        "id": "1519591038406512643",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109138338032881983",
+        "name": "逃离未来",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1519591038406512643/1791201860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860618328634773504/v_2ary7E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64,
+          "following_count": 343,
+          "like_count": 30,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 113
+        },
+        "url": "",
+        "username": "Dodot404",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

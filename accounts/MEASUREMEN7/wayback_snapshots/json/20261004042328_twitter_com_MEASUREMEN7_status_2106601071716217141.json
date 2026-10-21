@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2106601071716217141",
+    "created_at": "2026-10-04T04:23:28.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T05:23:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106601071716217141"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bolckashley/st…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/bolckashley/status/2106395424760471697",
+          "start": 10,
+          "url": "https://t.co/I64iux2rv9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106601071716217141",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106395424760471697",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "还有老资历限时返场 https://t.co/I64iux2rv9"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12213,
+        "height": 1024,
+        "media_key": "13_2106395373984194561",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106395373984194561/img/br1WMQIPCV4Zs_QN.jpg",
+        "public_metrics": {
+          "view_count": 10893
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106395373984194561/vid/avc1/320x568/f3NFKNpo2lpKyf8i.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106395373984194561/vid/avc1/480x852/7RnNBIMZw5q-SS4z.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106395373984194561/vid/avc1/576x1024/V76AHoosS7VJOfKe.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106395373984194561/pl/wkK3Ej5xGFtH9R2h.m3u8?v=cfc"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2106601071716217141",
+        "created_at": "2026-10-04T04:23:28.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T05:23:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106601071716217141"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bolckashley/st…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/bolckashley/status/2106395424760471697",
+              "start": 10,
+              "url": "https://t.co/I64iux2rv9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106601071716217141",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106395424760471697",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "还有老资历限时返场 https://t.co/I64iux2rv9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106395373984194561"
+          ]
+        },
+        "author_id": "1649365408779214848",
+        "conversation_id": "2106395424760471697",
+        "created_at": "2026-10-03T14:46:18.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T15:46:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106395424760471697"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WLthwEgpe3",
+              "end": 63,
+              "expanded_url": "https://x.com/bolckAshley/status/2106395424760471697/video/1",
+              "media_key": "13_2106395373984194561",
+              "start": 40,
+              "url": "https://t.co/WLthwEgpe3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106395424760471697",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2106395373984194561"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 45,
+          "impression_count": 18342,
+          "like_count": 300,
+          "quote_count": 3,
+          "reply_count": 13,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "法國抗議的學生們貌似真的把當年五月風暴的老資歷又給請回來了，老活動返場這一塊😹 https://t.co/WLthwEgpe3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2106601071716217141",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 304,
+          "like_count": 44069,
+          "listed_count": 1,
+          "media_count": 195,
+          "tweet_count": 9659
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n親友ちゃん：@yuki40582 @Usam8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 80,
+                "username": "yuki40582"
+              },
+              {
+                "end": 100,
+                "start": 91,
+                "username": "Usam8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2106599961353986087",
+        "name": "アシェー",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1790430700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103821100610473984/igO-lrb4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4810,
+          "following_count": 2276,
+          "like_count": 44890,
+          "listed_count": 33,
+          "media_count": 2258,
+          "tweet_count": 25485
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

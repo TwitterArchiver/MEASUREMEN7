@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2110973463653749196",
+    "created_at": "2026-10-16T06:21:26.000Z",
+    "display_text_range": [
+      9,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T07:21:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110979412653223947"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2019370115046023168",
+          "start": 0,
+          "username": "cl_clny"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110979412653223947",
+    "in_reply_to_user_id": "2019370115046023168",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110973463653749196",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cl_clny 可愛いw w"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1934,
+        "media_key": "3_2110973458930978816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUuvLS3b0AAzBV6.jpg",
+        "width": 1142
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2110973463653749196",
+        "created_at": "2026-10-16T06:21:26.000Z",
+        "display_text_range": [
+          9,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:21:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110979412653223947"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2019370115046023168",
+              "start": 0,
+              "username": "cl_clny"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110979412653223947",
+        "in_reply_to_user_id": "2019370115046023168",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110973463653749196",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cl_clny 可愛いw w"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110973458930978816"
+          ]
+        },
+        "author_id": "2019370115046023168",
+        "conversation_id": "2110973463653749196",
+        "created_at": "2026-10-16T05:57:48.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T06:57:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110973463653749196"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aY5q16iiOi",
+              "end": 31,
+              "expanded_url": "https://x.com/cl_clny/status/2110973463653749196/photo/1",
+              "media_key": "3_2110973458930978816",
+              "start": 8,
+              "url": "https://t.co/aY5q16iiOi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110973463653749196",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2110973458930978816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 283,
+          "like_count": 22,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "インスタ加工女 https://t.co/aY5q16iiOi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2110979412653223947",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332,
+          "following_count": 324,
+          "like_count": 46104,
+          "listed_count": 1,
+          "media_count": 214,
+          "tweet_count": 10131
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-05T11:18:58.000Z",
+        "description": "自己満",
+        "id": "2019370115046023168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110973758009987105",
+        "name": "clcl",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019370115046023168/1779086164",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083170403414134784/09oqQToj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 27,
+          "like_count": 1024,
+          "listed_count": 2,
+          "media_count": 48,
+          "tweet_count": 233
+        },
+        "url": "",
+        "username": "cl_clny",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2111366939192983690",
+    "created_at": "2026-10-17T09:04:12.000Z",
+    "display_text_range": [
+      23,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T10:04:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111382759587684403"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2075874605588430848",
+          "start": 0,
+          "username": "ustwelveer"
+        },
+        {
+          "end": 22,
+          "id": "2092091967903780865",
+          "start": 12,
+          "username": "Sowconbeo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111382759587684403",
+    "in_reply_to_user_id": "2075874605588430848",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111366939192983690",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ustwelveer @Sowconbeo 我回来了"
+  },
+  "errors": [
+    {
+      "detail": "User is unavailable: [Sowconbeo].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "Sowconbeo",
+      "resource_type": "user",
+      "title": "Resource Unavailable Error",
+      "type": "https://api.x.com/2/problems/resource-unavailable"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2111366939192983690",
+        "created_at": "2026-10-17T09:04:12.000Z",
+        "display_text_range": [
+          23,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T10:04:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111382759587684403"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2075874605588430848",
+              "start": 0,
+              "username": "ustwelveer"
+            },
+            {
+              "end": 22,
+              "id": "2092091967903780865",
+              "start": 12,
+              "username": "Sowconbeo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111382759587684403",
+        "in_reply_to_user_id": "2075874605588430848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111366939192983690",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ustwelveer @Sowconbeo 我回来了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075874605588430848",
+        "conversation_id": "2111366939192983690",
+        "created_at": "2026-10-17T08:01:20.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T09:01:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111366939192983690"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2092091967903780865",
+              "start": 2,
+              "username": "Sowconbeo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111366939192983690",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 72,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "分身@Sowconbeo被搞没了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2111382759587684403",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 329,
+          "following_count": 322,
+          "like_count": 46335,
+          "listed_count": 1,
+          "media_count": 215,
+          "tweet_count": 10187
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-11T09:31:26.000Z",
+        "description": "分身@Sowconbeo被弄没了不是我故意的找不回来😭我都难过死了\n回来这个号吧",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 2,
+                "username": "Sowconbeo"
+              }
+            ]
+          }
+        },
+        "id": "2075874605588430848",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111366939192983690",
+        "name": "twelve",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075874605588430848/1783765258",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080211913422831616/xHRpQHtp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 798,
+          "following_count": 2,
+          "like_count": 2856,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 73
+        },
+        "url": "",
+        "username": "ustwelveer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

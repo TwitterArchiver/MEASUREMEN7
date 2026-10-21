@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2106014274426683741",
+    "created_at": "2026-10-03T03:50:02.000Z",
+    "display_text_range": [
+      17,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T04:50:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106230267975434667"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1966987715590893568",
+          "start": 0,
+          "username": "xiwangyujuewang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106230267975434667",
+    "in_reply_to_user_id": "1966987715590893568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106014274426683741",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiwangyujuewang 这种确实会不好吃，因为好厚而且这个汁怎么看着这么像汤？！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 769,
+        "media_key": "3_2106014258496737280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HToQz1mbEAAqtd9.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2106014274426683741",
+        "created_at": "2026-10-03T03:50:02.000Z",
+        "display_text_range": [
+          17,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T04:50:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106230267975434667"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1966987715590893568",
+              "start": 0,
+              "username": "xiwangyujuewang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106230267975434667",
+        "in_reply_to_user_id": "1966987715590893568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106014274426683741",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiwangyujuewang 这种确实会不好吃，因为好厚而且这个汁怎么看着这么像汤？！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106014258496737280"
+          ]
+        },
+        "author_id": "1966987715590893568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2106014274426683741",
+        "created_at": "2026-10-02T13:31:45.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T14:31:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106014274426683741"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Lmu0exRyMh",
+              "end": 38,
+              "expanded_url": "https://x.com/xiwangyujuewang/status/2106014274426683741/photo/1",
+              "media_key": "3_2106014258496737280",
+              "start": 15,
+              "url": "https://t.co/Lmu0exRyMh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106014274426683741",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106014258496737280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 456,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "肠粉喵。\n\n（不好吃。。。） https://t.co/Lmu0exRyMh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2106230267975434667",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 303,
+          "like_count": 43762,
+          "listed_count": 1,
+          "media_count": 194,
+          "tweet_count": 9584
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-13T22:10:07.000Z",
+        "description": "低調退出鍵政圈……減肥ing。。。會把自己每天吃的食物發到推上\n左翼自由派/社會自由主義/反出生主義/ISFP/中抑重焦/中度睡眠障礙/苦逼的掛讀學生/百合騎士/互fo私信\n來世：@juewangyuxiwang 本帳號發布內容皆為紀錄生活 如引人不適請封鎖我謝謝 人身攻擊我的全家死光",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 90,
+                "username": "juewangyuxiwang"
+              }
+            ]
+          }
+        },
+        "id": "1966987715590893568",
+        "is_identity_verified": false,
+        "location": "8964",
+        "most_recent_tweet_id": "2106226508247580789",
+        "name": "声声笙声",
+        "pinned_tweet_id": "2104286490159452636",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1966987715590893568/1788955581",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097657807344721921/7qT-qszD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 160,
+          "following_count": 201,
+          "like_count": 5644,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 523
+        },
+        "url": "",
+        "username": "xiwangyujuewang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2108584347867721820",
+    "created_at": "2026-10-09T15:44:18.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T16:44:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108584347867721820"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xsuan7777777/s…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/xsuan7777777/status/2108546426385158221",
+          "start": 4,
+          "url": "https://t.co/Tij1XKM4PL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108584347867721820",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108546426385158221",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "太好了 https://t.co/Tij1XKM4PL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1058,
+        "media_key": "3_2108546401701621760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUMPx-HacAAImXK.jpg",
+        "width": 1180
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2108584347867721820",
+        "created_at": "2026-10-09T15:44:18.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T16:44:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108584347867721820"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xsuan7777777/s…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/xsuan7777777/status/2108546426385158221",
+              "start": 4,
+              "url": "https://t.co/Tij1XKM4PL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108584347867721820",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108546426385158221",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "太好了 https://t.co/Tij1XKM4PL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108546401701621760"
+          ]
+        },
+        "author_id": "2102090815082520576",
+        "conversation_id": "2108546426385158221",
+        "created_at": "2026-10-09T13:13:37.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T14:13:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108546426385158221"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kl2YUkp74x",
+              "end": 23,
+              "expanded_url": "https://x.com/Xsuan7777777/status/2108546426385158221/photo/1",
+              "media_key": "3_2108546401701621760",
+              "start": 0,
+              "url": "https://t.co/kl2YUkp74x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108546426385158221",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2108546401701621760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1125,
+          "like_count": 63,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/kl2YUkp74x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2108584347867721820",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 318,
+          "following_count": 306,
+          "like_count": 44936,
+          "listed_count": 1,
+          "media_count": 207,
+          "tweet_count": 9894
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-21T17:41:41.000Z",
+        "description": "重度抑郁重度解离/oder/🩸🔪（我今天关注上限了",
+        "id": "2102090815082520576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108564559959347597",
+        "name": "酸酸子777",
+        "pinned_tweet_id": "2106852792694694001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102090815082520576/1791147511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106851410344386560/rx_hCvGd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 237,
+          "following_count": 140,
+          "like_count": 59,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 72
+        },
+        "url": "",
+        "username": "Xsuan7777777",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

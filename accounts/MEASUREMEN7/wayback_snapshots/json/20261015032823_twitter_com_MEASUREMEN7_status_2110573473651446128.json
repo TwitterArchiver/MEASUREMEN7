@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2110438363740398049",
+    "created_at": "2026-10-15T03:28:23.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T04:28:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110573473651446128"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1569874996214009858",
+          "start": 0,
+          "username": "TenchiShikiumi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110573473651446128",
+    "in_reply_to_user_id": "1569874996214009858",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110438363740398049",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TenchiShikiumi 肖茂密"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2110438355561578496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUnIgLebgAAz9Rr.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2110438363740398049",
+        "created_at": "2026-10-15T03:28:23.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T04:28:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110573473651446128"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1569874996214009858",
+              "start": 0,
+              "username": "TenchiShikiumi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110573473651446128",
+        "in_reply_to_user_id": "1569874996214009858",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110438363740398049",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TenchiShikiumi 肖茂密"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110438355561578496"
+          ]
+        },
+        "author_id": "1569874996214009858",
+        "conversation_id": "2110438363740398049",
+        "created_at": "2026-10-14T18:31:30.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T19:31:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110438363740398049"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uopZLW085W",
+              "end": 32,
+              "expanded_url": "https://x.com/TenchiShikiumi/status/2110438363740398049/photo/1",
+              "media_key": "3_2110438355561578496",
+              "start": 9,
+              "url": "https://t.co/uopZLW085W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110438363740398049",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110438355561578496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "抗拒镜头跟我一样 https://t.co/uopZLW085W"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2110573473651446128",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 329,
+          "following_count": 324,
+          "like_count": 45871,
+          "listed_count": 1,
+          "media_count": 214,
+          "tweet_count": 10092
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-14T02:25:49.000Z",
+        "description": "我是女的！不约！不买🍃！不搞政！不混圈！／通灵巫术／阿普唑吡坦信徒 ／互fo随意，你互我就回给你点赞／  istj-A／03／思维障碍／遗传ASD／脑损／认知障碍／阅读交流障碍／重焦惊恐／谱系症状／💊／可能意外飞升",
+        "id": "1569874996214009858",
+        "is_identity_verified": false,
+        "location": "太阳",
+        "most_recent_tweet_id": "2110569796240822359",
+        "name": "△suppa▽",
+        "pinned_tweet_id": "2107958692239000004",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1569874996214009858/1791842860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094849188911845376/THTbHN1h_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 179,
+          "like_count": 835,
+          "listed_count": 0,
+          "media_count": 167,
+          "tweet_count": 636
+        },
+        "url": "",
+        "username": "TenchiShikiumi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

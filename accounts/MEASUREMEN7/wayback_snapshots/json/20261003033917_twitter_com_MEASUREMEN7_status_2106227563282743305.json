@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2106082359724703798",
+    "created_at": "2026-10-03T03:39:17.000Z",
+    "display_text_range": [
+      14,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T04:39:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106227563282743305"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1942846033769242624",
+          "start": 0,
+          "username": "hunhunxiaoyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106227563282743305",
+    "in_reply_to_user_id": "1942846033769242624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106082359724703798",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hunhunxiaoyu 我的十八岁生日是从医院里出来，接着上课"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2106082359724703798",
+        "created_at": "2026-10-03T03:39:17.000Z",
+        "display_text_range": [
+          14,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T04:39:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106227563282743305"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1942846033769242624",
+              "start": 0,
+              "username": "hunhunxiaoyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106227563282743305",
+        "in_reply_to_user_id": "1942846033769242624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106082359724703798",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hunhunxiaoyu 我的十八岁生日是从医院里出来，接着上课"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942846033769242624",
+        "conversation_id": "2106082359724703798",
+        "created_at": "2026-10-02T18:02:18.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T19:02:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106082359724703798"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106082359724703798",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 152,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我无法想象我的未来 还有一百多天就十八岁了 那一天我究竟是会写好遗书跳楼还是一个人坐上去第三医院的车或者依旧麻木的去学校？我不知道。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2106227563282743305",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 303,
+          "like_count": 43737,
+          "listed_count": 1,
+          "media_count": 194,
+          "tweet_count": 9577
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-09T07:19:33.000Z",
+        "description": "一个低精力人类。\n09 摩羯 双性恋",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "icity.ly/u/rain_yu7",
+                "end": 23,
+                "expanded_url": "http://icity.ly/u/rain_yu7",
+                "start": 0,
+                "url": "https://t.co/4IBaUKWcaB"
+              }
+            ]
+          }
+        },
+        "id": "1942846033769242624",
+        "is_identity_verified": false,
+        "location": "文明绿色健康上网心理脆弱不要骚扰我",
+        "most_recent_tweet_id": "2106221474017321378",
+        "name": "世界是为你才变的吗",
+        "pinned_tweet_id": "2030243403292934204",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942846033769242624/1790947084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049911161475538944/AMyDwej2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 163,
+          "like_count": 3192,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 152
+        },
+        "url": "https://t.co/4IBaUKWcaB",
+        "username": "hunhunxiaoyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

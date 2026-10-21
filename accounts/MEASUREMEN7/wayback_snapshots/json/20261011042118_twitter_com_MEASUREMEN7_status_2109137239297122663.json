@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2109134051345043724",
+    "created_at": "2026-10-11T04:21:18.000Z",
+    "display_text_range": [
+      16,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T05:21:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109137239297122663"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2088823399493906433",
+          "start": 0,
+          "username": "QianQian_8964_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109137239297122663",
+    "in_reply_to_user_id": "2088823399493906433",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109134051345043724",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@QianQian_8964_ 好，我入😋"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2109125194313076736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUUeMInbkAAIzwX.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2109134027567579136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUUmOTDawAAKaDs.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2109134040217653248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUUmPCLbkAAYy86.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2109134051345043724",
+        "created_at": "2026-10-11T04:21:18.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:21:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109137239297122663"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2088823399493906433",
+              "start": 0,
+              "username": "QianQian_8964_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109137239297122663",
+        "in_reply_to_user_id": "2088823399493906433",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109134051345043724",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@QianQian_8964_ 好，我入😋"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109125194313076736",
+            "3_2109134027567579136",
+            "3_2109134040217653248"
+          ]
+        },
+        "author_id": "2088823399493906433",
+        "conversation_id": "2109134051345043724",
+        "created_at": "2026-10-11T04:08:38.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:08:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109134051345043724"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/q1HKEfyAJH",
+              "end": 40,
+              "expanded_url": "https://x.com/QianQian_8964_/status/2109134051345043724/photo/1",
+              "media_key": "3_2109125194313076736",
+              "start": 17,
+              "url": "https://t.co/q1HKEfyAJH"
+            },
+            {
+              "display_url": "pic.x.com/q1HKEfyAJH",
+              "end": 40,
+              "expanded_url": "https://x.com/QianQian_8964_/status/2109134051345043724/photo/1",
+              "media_key": "3_2109134027567579136",
+              "start": 17,
+              "url": "https://t.co/q1HKEfyAJH"
+            },
+            {
+              "display_url": "pic.x.com/q1HKEfyAJH",
+              "end": 40,
+              "expanded_url": "https://x.com/QianQian_8964_/status/2109134051345043724/photo/1",
+              "media_key": "3_2109134040217653248",
+              "start": 17,
+              "url": "https://t.co/q1HKEfyAJH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109134051345043724",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109125194313076736"
+          },
+          {
+            "media_key": "3_2109134027567579136"
+          },
+          {
+            "media_key": "3_2109134040217653248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 90,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "見到沒人理我不懂得趁虛而入嗎？。 https://t.co/q1HKEfyAJH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2109137239297122663",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 312,
+          "like_count": 45201,
+          "listed_count": 1,
+          "media_count": 208,
+          "tweet_count": 9958
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T03:06:05.000Z",
+        "description": "@7q468438x8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 0,
+                "username": "7q468438x8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/_tomato._.fanq…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/_tomato._.fanqie_2",
+                "start": 0,
+                "url": "https://t.co/mDDFP5MTK7"
+              }
+            ]
+          }
+        },
+        "id": "2088823399493906433",
+        "is_identity_verified": false,
+        "location": "我在你身後👁️",
+        "most_recent_tweet_id": "2109135220855197723",
+        "name": ":3",
+        "pinned_tweet_id": "2091134671627391117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088823399493906433/1789439828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088826346969714688/-8dCODs5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1468,
+          "following_count": 17,
+          "like_count": 299,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 245
+        },
+        "url": "https://t.co/mDDFP5MTK7",
+        "username": "QianQian_8964_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

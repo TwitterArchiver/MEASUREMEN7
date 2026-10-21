@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2106719614889775260",
+    "created_at": "2026-10-04T13:13:12.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T14:13:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106734382849683943"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2071728587070480384",
+          "start": 0,
+          "username": "EmanonLynx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106734382849683943",
+    "in_reply_to_user_id": "2071728587070480384",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106729680909017512",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EmanonLynx 小猫不丑…不丑哦"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 396,
+        "media_key": "3_2106729655843868674",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTybdcZa0AISJB7.jpg",
+        "width": 431
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2106719614889775260",
+        "created_at": "2026-10-04T13:13:12.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T14:13:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106734382849683943"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2071728587070480384",
+              "start": 0,
+              "username": "EmanonLynx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106734382849683943",
+        "in_reply_to_user_id": "2071728587070480384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106729680909017512",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EmanonLynx 小猫不丑…不丑哦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106729655843868674"
+          ]
+        },
+        "author_id": "2071728587070480384",
+        "conversation_id": "2106719614889775260",
+        "created_at": "2026-10-04T12:54:31.000Z",
+        "display_text_range": [
+          13,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T13:54:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106729680909017512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1888239230020661248",
+              "start": 0,
+              "username": "MEASUREMEN7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CYBG09vOwE",
+              "end": 51,
+              "expanded_url": "https://x.com/EmanonLynx/status/2106729680909017512/photo/1",
+              "media_key": "3_2106729655843868674",
+              "start": 28,
+              "url": "https://t.co/CYBG09vOwE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106729680909017512",
+        "in_reply_to_user_id": "1888239230020661248",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106729655843868674"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106719614889775260",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MEASUREMEN7 给你看今天拍的小丑猫哈哈哈哈 https://t.co/CYBG09vOwE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2106734382849683943",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 325,
+          "following_count": 304,
+          "like_count": 44175,
+          "listed_count": 1,
+          "media_count": 199,
+          "tweet_count": 9697
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T22:53:46.000Z",
+        "description": "一些碎碎念\n一个乐观又悲观的人",
+        "id": "2071728587070480384",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106729680909017512",
+        "name": "幸福是…",
+        "pinned_tweet_id": "2106570565033333243",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071728587070480384/1790734518",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106002131144892416/menE9QYU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 3,
+          "like_count": 1087,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 314
+        },
+        "url": "",
+        "username": "EmanonLynx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2108914116295565677",
+    "created_at": "2026-10-10T13:36:30.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T14:36:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108914572057079903"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2070894139953311744",
+          "start": 0,
+          "username": "Mememechan_3066"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108914572057079903",
+    "in_reply_to_user_id": "2070894139953311744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108914116295565677",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mememechan_3066 汪汪🐕"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2108914106652930048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUReNNzbsAAqBvN.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2108914116295565677",
+        "created_at": "2026-10-10T13:36:30.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T14:36:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108914572057079903"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2070894139953311744",
+              "start": 0,
+              "username": "Mememechan_3066"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108914572057079903",
+        "in_reply_to_user_id": "2070894139953311744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108914116295565677",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mememechan_3066 汪汪🐕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108914106652930048"
+          ]
+        },
+        "author_id": "2070894139953311744",
+        "conversation_id": "2108914116295565677",
+        "created_at": "2026-10-10T13:34:41.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T14:34:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108914116295565677"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 16,
+              "start": 13,
+              "tag": "足控"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QTSfUBU3jO",
+              "end": 40,
+              "expanded_url": "https://x.com/Mememechan_3066/status/2108914116295565677/photo/1",
+              "media_key": "3_2108914106652930048",
+              "start": 17,
+              "url": "https://t.co/QTSfUBU3jO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108914116295565677",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108914106652930048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "贱狗，喜欢吗？(＾ω＾)\n#足控 https://t.co/QTSfUBU3jO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2108914572057079903",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 308,
+          "like_count": 45086,
+          "listed_count": 1,
+          "media_count": 208,
+          "tweet_count": 9928
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T15:40:07.000Z",
+        "description": "使用我，然后抛下我。\n地雷，请不要在不了解我的时候轻浮的说爱我。\n日常碎碎念请关注@yume_2446",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 41,
+                "username": "yume_2446"
+              }
+            ]
+          }
+        },
+        "id": "2070894139953311744",
+        "is_identity_verified": false,
+        "location": "梦境",
+        "most_recent_tweet_id": "2108914116295565677",
+        "name": "赛博斐济杯",
+        "pinned_tweet_id": "2084536432283230563",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070894139953311744/1782575789",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075927214512812032/TFrssCtw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2187,
+          "following_count": 84,
+          "like_count": 1046,
+          "listed_count": 7,
+          "media_count": 29,
+          "tweet_count": 82
+        },
+        "url": "",
+        "username": "Mememechan_3066",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

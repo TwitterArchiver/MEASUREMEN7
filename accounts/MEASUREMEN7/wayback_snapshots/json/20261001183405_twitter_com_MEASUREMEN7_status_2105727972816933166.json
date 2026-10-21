@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2105693488432210378",
+    "created_at": "2026-10-01T18:34:05.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T19:34:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105727972816933166"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2079818716184010753",
+          "start": 0,
+          "username": "fifteen0105ting"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105727972816933166",
+    "in_reply_to_user_id": "2079818716184010753",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105693488432210378",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fifteen0105ting 不良jk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2105693467829821440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTjtDXPbYAARgz_.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2105693488432210378",
+        "created_at": "2026-10-01T18:34:05.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T19:34:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105727972816933166"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2079818716184010753",
+              "start": 0,
+              "username": "fifteen0105ting"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105727972816933166",
+        "in_reply_to_user_id": "2079818716184010753",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105693488432210378",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fifteen0105ting 不良jk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105693467829821440"
+          ]
+        },
+        "author_id": "2079818716184010753",
+        "conversation_id": "2105693488432210378",
+        "created_at": "2026-10-01T16:17:04.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T17:17:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105693488432210378"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WOevVXvzxT",
+              "end": 34,
+              "expanded_url": "https://x.com/fifteen0105ting/status/2105693488432210378/photo/1",
+              "media_key": "3_2105693467829821440",
+              "start": 11,
+              "url": "https://t.co/WOevVXvzxT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105693488432210378",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105693467829821440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 518,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "明天素不良少女出街。 https://t.co/WOevVXvzxT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2105727972816933166",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 299,
+          "like_count": 43410,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 9506
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-22T06:41:53.000Z",
+        "description": "10后的一个小女孩。\n纯绿🚪28",
+        "id": "2079818716184010753",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105706803421938121",
+        "name": "fifteen",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079818716184010753/1790776190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105294047678255104/Hi7LQA8N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1928,
+          "following_count": 25,
+          "like_count": 950,
+          "listed_count": 2,
+          "media_count": 38,
+          "tweet_count": 496
+        },
+        "url": "",
+        "username": "fifteen0105ting",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

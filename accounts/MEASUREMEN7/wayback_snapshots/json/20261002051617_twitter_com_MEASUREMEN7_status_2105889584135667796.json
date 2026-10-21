@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2105305847031296090",
+    "created_at": "2026-10-02T05:16:17.000Z",
+    "display_text_range": [
+      17,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T06:16:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105889584135667796"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2070894139953311744",
+          "start": 0,
+          "username": "Mememechan_3066"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105889584135667796",
+    "in_reply_to_user_id": "2070894139953311744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105305847031296090",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mememechan_3066 这个发色好好看"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105305828907786240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTeMfzuboAAvqKf.jpg",
+        "width": 1324
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2105305847031296090",
+        "created_at": "2026-10-02T05:16:17.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T06:16:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105889584135667796"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2070894139953311744",
+              "start": 0,
+              "username": "Mememechan_3066"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105889584135667796",
+        "in_reply_to_user_id": "2070894139953311744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105305847031296090",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mememechan_3066 这个发色好好看"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105305828907786240"
+          ]
+        },
+        "author_id": "2070894139953311744",
+        "conversation_id": "2105305847031296090",
+        "created_at": "2026-09-30T14:36:43.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T15:36:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105305847031296090"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 27,
+              "tag": "萝莉"
+            },
+            {
+              "end": 34,
+              "start": 31,
+              "tag": "足控"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/F7zpL5KBrT",
+              "end": 58,
+              "expanded_url": "https://x.com/Mememechan_3066/status/2105305847031296090/photo/1",
+              "media_key": "3_2105305828907786240",
+              "start": 35,
+              "url": "https://t.co/F7zpL5KBrT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105305847031296090",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105305828907786240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 1134,
+          "like_count": 116,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感觉自己染的还不错（？但断了很多头发ﾍ(;´Д｀ﾍ)\n#萝莉 #足控 https://t.co/F7zpL5KBrT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2105889584135667796",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 301,
+          "like_count": 43538,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 9538
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T15:40:07.000Z",
+        "description": "使用我，然后抛下我。\n地雷，请不要在不了解我的时候轻浮的说爱我。\n日常碎碎念请关注@yume_2446",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 41,
+                "username": "yume_2446"
+              }
+            ]
+          }
+        },
+        "id": "2070894139953311744",
+        "is_identity_verified": false,
+        "location": "梦境",
+        "most_recent_tweet_id": "2105888909104427227",
+        "name": "赛博斐济杯",
+        "pinned_tweet_id": "2084536432283230563",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070894139953311744/1782575789",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075927214512812032/TFrssCtw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2066,
+          "following_count": 86,
+          "like_count": 939,
+          "listed_count": 6,
+          "media_count": 24,
+          "tweet_count": 67
+        },
+        "url": "",
+        "username": "Mememechan_3066",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

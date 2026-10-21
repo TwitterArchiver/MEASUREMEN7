@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2107503611672715771",
+    "created_at": "2026-10-06T16:09:51.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T17:09:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107503611672715771"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1899976477396918272",
+          "start": 3,
+          "username": "Qiniansea"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107503611672715771",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107491940778254812",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Qiniansea: 许愿明早睡醒ngl有99+"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2107503611672715771",
+        "created_at": "2026-10-06T16:09:51.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T17:09:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107503611672715771"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1899976477396918272",
+              "start": 3,
+              "username": "Qiniansea"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107503611672715771",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107491940778254812",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Qiniansea: 许愿明早睡醒ngl有99+"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1899976477396918272",
+        "conversation_id": "2107491940778254812",
+        "created_at": "2026-10-06T15:23:28.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T16:23:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107491940778254812"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107491940778254812",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 68,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "许愿明早睡醒ngl有99+"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2107503611672715771",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 304,
+          "like_count": 44588,
+          "listed_count": 1,
+          "media_count": 205,
+          "tweet_count": 9808
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-13T00:11:42.000Z",
+        "description": "匿名提问https://t.co/u88wDW5y7s\n二世@hopehxjirk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 30,
+                "username": "hopehxjirk"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/qiniansea1",
+                "end": 27,
+                "expanded_url": "https://ngl.link/qiniansea1",
+                "start": 4,
+                "url": "https://t.co/u88wDW5y7s"
+              }
+            ]
+          }
+        },
+        "id": "1899976477396918272",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107494023082737795",
+        "name": "牙牙乐",
+        "pinned_tweet_id": "2095909537895338052",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1899976477396918272/1790916070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105880696564940800/MlaEv860_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 146,
+          "following_count": 127,
+          "like_count": 43211,
+          "listed_count": 0,
+          "media_count": 549,
+          "tweet_count": 8992
+        },
+        "url": "",
+        "username": "Qiniansea",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

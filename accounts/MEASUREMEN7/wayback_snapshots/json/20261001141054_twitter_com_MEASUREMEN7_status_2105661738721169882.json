@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2105661738721169882",
+    "created_at": "2026-10-01T14:10:54.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T15:10:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105661738721169882"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zhuzhuzhuzhusi…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/zhuzhuzhuzhusiz/status/2105396001830064255",
+          "start": 8,
+          "url": "https://t.co/jhy93SKeFd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105661738721169882",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105396001830064255",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "转生成长发男（ https://t.co/jhy93SKeFd"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2105661738721169882",
+        "created_at": "2026-10-01T14:10:54.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T15:10:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105661738721169882"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhuzhuzhuzhusi…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/zhuzhuzhuzhusiz/status/2105396001830064255",
+              "start": 8,
+              "url": "https://t.co/jhy93SKeFd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105661738721169882",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105396001830064255",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "转生成长发男（ https://t.co/jhy93SKeFd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089408201209102336",
+        "conversation_id": "2105396001830064255",
+        "created_at": "2026-09-30T20:34:57.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T21:34:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105396001830064255"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105396001830064255",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 833,
+          "like_count": 24,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我幻想自己成了长发男，这样就会有地雷女喜欢我了吧，我们一起养了一只小猫，去东山口拍ootd。我陪她ed，她陪我od，她不会嫌弃我，她说我是她的唯一。我们一起去挪威，一起学溜冰，我想跟她一起去南极，跟她在一起我好开心，因为有了她我的生活才有了色彩。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2105661738721169882",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 317,
+          "following_count": 299,
+          "like_count": 43320,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 9481
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T17:45:53.000Z",
+        "description": "@wbuzdwsmdoubzd\njj @shashatsi7\n防炸@zerooooouy69",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 0,
+                "username": "wbuzdwsmdoubzd"
+              },
+              {
+                "end": 30,
+                "start": 19,
+                "username": "shashatsi7"
+              },
+              {
+                "end": 46,
+                "start": 33,
+                "username": "zerooooouy69"
+              }
+            ]
+          }
+        },
+        "id": "2089408201209102336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105661135462727756",
+        "name": "炸炸的玉6.0",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089408201209102336/1788779799",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103850772836519936/EBoWFVsq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 507,
+          "following_count": 307,
+          "like_count": 2052,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 1108
+        },
+        "url": "",
+        "username": "zhuzhuzhuzhusiz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

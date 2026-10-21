@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2110140345979895978",
+    "created_at": "2026-10-14T10:22:27.000Z",
+    "display_text_range": [
+      25,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T11:22:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110315290831827223"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2109664797616922624",
+          "start": 0,
+          "username": "konakoaaa"
+        },
+        {
+          "end": 24,
+          "id": "2084631649321656320",
+          "start": 11,
+          "username": "Ririnka23333"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110315290831827223",
+    "in_reply_to_user_id": "2109664797616922624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110264674298331256",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@konakoaaa @Ririnka23333 给炸玉大人上贡✋😭✋"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2110140345979895978",
+        "created_at": "2026-10-14T10:22:27.000Z",
+        "display_text_range": [
+          25,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T11:22:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110315290831827223"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2109664797616922624",
+              "start": 0,
+              "username": "konakoaaa"
+            },
+            {
+              "end": 24,
+              "id": "2084631649321656320",
+              "start": 11,
+              "username": "Ririnka23333"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110315290831827223",
+        "in_reply_to_user_id": "2109664797616922624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110264674298331256",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@konakoaaa @Ririnka23333 给炸玉大人上贡✋😭✋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109664797616922624",
+        "conversation_id": "2110140345979895978",
+        "created_at": "2026-10-14T07:01:19.000Z",
+        "display_text_range": [
+          14,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T08:01:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110264674298331256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2084631649321656320",
+              "start": 0,
+              "username": "Ririnka23333"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110264674298331256",
+        "in_reply_to_user_id": "2084631649321656320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110140345979895978",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ririnka23333 臭婊子来给祖宗野爹上贡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2110315290831827223",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328,
+          "following_count": 323,
+          "like_count": 45759,
+          "listed_count": 1,
+          "media_count": 212,
+          "tweet_count": 10064
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-12T15:19:09.000Z",
+        "description": "我喜欢数字8",
+        "id": "2109664797616922624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110314957904708012",
+        "name": "炸玉/.＼代目",
+        "pinned_tweet_id": "2109922697291727244",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109664797616922624/1791818428",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109665346114424832/62CjYBtO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 98,
+          "following_count": 79,
+          "like_count": 96,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 83
+        },
+        "url": "",
+        "username": "konakoaaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-04T13:26:05.000Z",
+        "description": "你可真笨",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ririririnka0808",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ririririnka0808",
+                "start": 0,
+                "url": "https://t.co/p3TFnzKOoX"
+              }
+            ]
+          }
+        },
+        "id": "2084631649321656320",
+        "is_identity_verified": false,
+        "location": "提问箱－＞",
+        "most_recent_tweet_id": "2110140345979895978",
+        "name": "RirinkanoSuika",
+        "pinned_tweet_id": "2106676593532035438",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084631649321656320/1786277163",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104908024414449664/loGIl3MN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 102,
+          "like_count": 248,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 395
+        },
+        "url": "https://t.co/p3TFnzKOoX",
+        "username": "Ririnka23333",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

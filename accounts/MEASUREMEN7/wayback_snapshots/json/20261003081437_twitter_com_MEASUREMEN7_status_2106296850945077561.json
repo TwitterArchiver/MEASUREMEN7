@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2106287781022675194",
+    "created_at": "2026-10-03T08:14:37.000Z",
+    "display_text_range": [
+      12,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T09:14:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106296850945077561"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1661759505162711040",
+          "start": 0,
+          "username": "alielie_qq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106296850945077561",
+    "in_reply_to_user_id": "1661759505162711040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106287781022675194",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@alielie_qq 我一直很奇怪为什么要这样"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 846,
+        "media_key": "3_2106287770092331008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTsJkTsaYAAARUE.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2106287781022675194",
+        "created_at": "2026-10-03T08:14:37.000Z",
+        "display_text_range": [
+          12,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T09:14:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106296850945077561"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1661759505162711040",
+              "start": 0,
+              "username": "alielie_qq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106296850945077561",
+        "in_reply_to_user_id": "1661759505162711040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106287781022675194",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@alielie_qq 我一直很奇怪为什么要这样"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106287770092331008"
+          ]
+        },
+        "author_id": "1661759505162711040",
+        "conversation_id": "2106287781022675194",
+        "created_at": "2026-10-03T07:38:34.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T08:38:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106287781022675194"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5p0ldonCFc",
+              "end": 51,
+              "expanded_url": "https://x.com/alielie_qq/status/2106287781022675194/photo/1",
+              "media_key": "3_2106287770092331008",
+              "start": 28,
+              "url": "https://t.co/5p0ldonCFc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106287781022675194",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106287770092331008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "昨天晚上看到的\n支那豬鬧麻了。這種蠢貨完全引人生理不適 https://t.co/5p0ldonCFc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2106296850945077561",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 302,
+          "like_count": 43848,
+          "listed_count": 1,
+          "media_count": 194,
+          "tweet_count": 9606
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-25T15:42:10.000Z",
+        "description": "這裡是永远愛着你的qianyun愆昀 可以叫我千云（千雲也行了）\n2011.7.5 性別酷兒 衹是個普通的小孩子罷了\n🔪🚬💊精神疾病 ADHD\n存在主義 建構主義 由此展開對世界的理解\n請不要討厭我好嗎 有什麼事可以告訴我我會去做的 不過隨意人身攻擊的話希望你早點死掉呢\n前世@qianyunhr",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 148,
+                "start": 138,
+                "username": "qianyunhr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qianyunhr",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qianyunhr",
+                "start": 0,
+                "url": "https://t.co/tpUs9EAzyO"
+              }
+            ]
+          }
+        },
+        "id": "1661759505162711040",
+        "is_identity_verified": false,
+        "location": "香椿树街",
+        "most_recent_tweet_id": "2106291651123835178",
+        "name": "qianyun2.0",
+        "pinned_tweet_id": "2105830688306200892",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1661759505162711040/1790916366",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105231678138703872/COKpykQo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 95,
+          "following_count": 84,
+          "like_count": 1222,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 252
+        },
+        "url": "https://t.co/tpUs9EAzyO",
+        "username": "alielie_qq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

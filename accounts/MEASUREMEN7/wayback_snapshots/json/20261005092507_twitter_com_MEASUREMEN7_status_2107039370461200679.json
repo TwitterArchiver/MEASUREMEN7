@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2107039370461200679",
+    "created_at": "2026-10-05T09:25:07.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T10:25:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107039370461200679"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2102811451606134784",
+          "start": 3,
+          "username": "tusimbhnbz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107039370461200679",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 45
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106988668829511686",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tusimbhnbz: 朋友，你不能一天开关vpn几十次，拿起手机就开vpn上X看看有没有通知或者私聊，然后发现没有就疯狂发推文来吸引注意力以此满足自己的高需求和占有欲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2107039370461200679",
+        "created_at": "2026-10-05T09:25:07.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T10:25:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107039370461200679"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2102811451606134784",
+              "start": 3,
+              "username": "tusimbhnbz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107039370461200679",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 45
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106988668829511686",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tusimbhnbz: 朋友，你不能一天开关vpn几十次，拿起手机就开vpn上X看看有没有通知或者私聊，然后发现没有就疯狂发推文来吸引注意力以此满足自己的高需求和占有欲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102811451606134784",
+        "conversation_id": "2106988668829511686",
+        "created_at": "2026-10-05T06:03:39.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T07:03:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106988668829511686"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106988668829511686",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 45600,
+          "like_count": 421,
+          "quote_count": 30,
+          "reply_count": 165,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "朋友，你不能一天开关vpn几十次，拿起手机就开vpn上X看看有没有通知或者私聊，然后发现没有就疯狂发推文来吸引注意力以此满足自己的高需求和占有欲"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2107039370461200679",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 302,
+          "like_count": 44300,
+          "listed_count": 1,
+          "media_count": 200,
+          "tweet_count": 9734
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-23T17:25:32.000Z",
+        "description": "switch\n完全服务型人格\n约炮请务必联系我\n一天12小时刷推之人，什么都可以和我聊哦～无论是聊骚聊黄还是聊兴趣爱好或者日常生活都可以\n完全碎碎念之人\n上网只为交友…… 维持人形好困难啊……",
+        "id": "2102811451606134784",
+        "is_identity_verified": false,
+        "location": "深圳",
+        "most_recent_tweet_id": "2107038260166099142",
+        "name": "吐司面包",
+        "pinned_tweet_id": "2106614613202882787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102811451606134784/1791044064",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102811708284968960/ZgK17aQ7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 143,
+          "following_count": 417,
+          "like_count": 2539,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 1189
+        },
+        "url": "",
+        "username": "tusimbhnbz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

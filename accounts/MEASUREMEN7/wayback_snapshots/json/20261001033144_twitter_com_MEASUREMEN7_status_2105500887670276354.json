@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2105344852221419990",
+    "created_at": "2026-10-01T03:31:44.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T04:31:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105500887670276354"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1644336219751583747",
+          "start": 0,
+          "username": "banban4444886"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105500887670276354",
+    "in_reply_to_user_id": "1644336219751583747",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105344852221419990",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@banban4444886 （吐血"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105344844415852544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTev-z0bYAA6B4o.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2105344852221419990",
+        "created_at": "2026-10-01T03:31:44.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T04:31:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105500887670276354"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1644336219751583747",
+              "start": 0,
+              "username": "banban4444886"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105500887670276354",
+        "in_reply_to_user_id": "1644336219751583747",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105344852221419990",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@banban4444886 （吐血"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105344844415852544"
+          ]
+        },
+        "author_id": "1644336219751583747",
+        "conversation_id": "2105344852221419990",
+        "created_at": "2026-09-30T17:11:42.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T18:11:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105344852221419990"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dir3OduT7o",
+              "end": 23,
+              "expanded_url": "https://x.com/banban4444886/status/2105344852221419990/photo/1",
+              "media_key": "3_2105344844415852544",
+              "start": 0,
+              "url": "https://t.co/dir3OduT7o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105344852221419990",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2105344844415852544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 182,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/dir3OduT7o"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2105500887670276354",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 313,
+          "following_count": 298,
+          "like_count": 43178,
+          "listed_count": 1,
+          "media_count": 192,
+          "tweet_count": 9449
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-07T13:48:14.000Z",
+        "description": "我闻到了不属于我的早晨的味道，是谁把它带到这里来的？",
+        "id": "1644336219751583747",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105344852221419990",
+        "name": "刹那",
+        "pinned_tweet_id": "2057725717442650280",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1644336219751583747/1756257571",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082428362161901568/Vl0ZIG-r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1004,
+          "following_count": 91,
+          "like_count": 1404,
+          "listed_count": 2,
+          "media_count": 109,
+          "tweet_count": 1001
+        },
+        "url": "",
+        "username": "banban4444886",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

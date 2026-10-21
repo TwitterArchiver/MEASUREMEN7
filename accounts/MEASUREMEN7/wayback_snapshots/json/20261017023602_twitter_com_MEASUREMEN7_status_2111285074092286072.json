@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2111202114622124171",
+    "created_at": "2026-10-17T02:36:02.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T03:36:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111285074092286072"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2087450430649544704",
+          "start": 0,
+          "username": "isouko125"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111285074092286072",
+    "in_reply_to_user_id": "2087450430649544704",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111202114622124171",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@isouko125 拒绝滥交"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2111202114622124171",
+        "created_at": "2026-10-17T02:36:02.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T03:36:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111285074092286072"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2087450430649544704",
+              "start": 0,
+              "username": "isouko125"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111285074092286072",
+        "in_reply_to_user_id": "2087450430649544704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111202114622124171",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@isouko125 拒绝滥交"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2087450430649544704",
+        "conversation_id": "2111202114622124171",
+        "created_at": "2026-10-16T21:06:23.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T22:06:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111202114622124171"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111202114622124171",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 249,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "无论男的还是女的滥交频繁更换或者拥有多个性伴侣都不好吧虽然也能理解有这种特殊癖好但是这个是不值得提倡的还容易得性病，然后也不双标吧就是男的也不要觉得自己睡了很多个很厉害这也是不自爱，然后说女生已经被睡过了觉得女生不行啊就是人不是物品但是希望爱惜自己的身体"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2111285074092286072",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 330,
+          "following_count": 323,
+          "like_count": 46290,
+          "listed_count": 1,
+          "media_count": 215,
+          "tweet_count": 10172
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T08:07:29.000Z",
+        "description": "双相精分焦虑asd/无性别/泛性恋/爱好/碎碎念/尼特/电波系/💊恋痛症/黑深残/啥都沾点/塔罗/专心经营自己的糖比生活\n同类互fo喵，大号被击毙了 ，清水推\nqq群854686674，永遠に幻想の中で溺れている\n日本語/English/한국어，这里是郁郁子二代目",
+        "id": "2087450430649544704",
+        "is_identity_verified": false,
+        "location": "宇宙",
+        "most_recent_tweet_id": "2111249016243798526",
+        "name": "鬱utsuko",
+        "pinned_tweet_id": "2096864988078215250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087450430649544704/1792110437",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087451503644778496/9wapZlZl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 165,
+          "following_count": 124,
+          "like_count": 1877,
+          "listed_count": 0,
+          "media_count": 109,
+          "tweet_count": 601
+        },
+        "url": "",
+        "username": "isouko125",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

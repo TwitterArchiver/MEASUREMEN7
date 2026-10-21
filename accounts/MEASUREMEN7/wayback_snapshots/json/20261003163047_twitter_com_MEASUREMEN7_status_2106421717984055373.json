@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2106412966627393747",
+    "created_at": "2026-10-03T16:30:47.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T17:30:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106421717984055373"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1942846033769242624",
+          "start": 0,
+          "username": "hunhunxiaoyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106421717984055373",
+    "in_reply_to_user_id": "1942846033769242624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106412966627393747",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hunhunxiaoyu 抱抱是对的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2106412966627393747",
+        "created_at": "2026-10-03T16:30:47.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T17:30:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106421717984055373"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1942846033769242624",
+              "start": 0,
+              "username": "hunhunxiaoyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106421717984055373",
+        "in_reply_to_user_id": "1942846033769242624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106412966627393747",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hunhunxiaoyu 抱抱是对的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942846033769242624",
+        "conversation_id": "2106412966627393747",
+        "created_at": "2026-10-03T15:56:01.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T16:56:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106412966627393747"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106412966627393747",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "发明约炮的人能不能发明个约抱 我想在秋天公园的长椅上彼此靠一会"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2106421717984055373",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 304,
+          "like_count": 43995,
+          "listed_count": 1,
+          "media_count": 195,
+          "tweet_count": 9643
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-09T07:19:33.000Z",
+        "description": "一个低精力人类。\n09 摩羯 双性恋",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "icity.ly/u/rain_yu7",
+                "end": 23,
+                "expanded_url": "http://icity.ly/u/rain_yu7",
+                "start": 0,
+                "url": "https://t.co/4IBaUKWcaB"
+              }
+            ]
+          }
+        },
+        "id": "1942846033769242624",
+        "is_identity_verified": false,
+        "location": "文明绿色健康上网心理脆弱不要骚扰我",
+        "most_recent_tweet_id": "2106414014985277927",
+        "name": "世界是为你才变的吗",
+        "pinned_tweet_id": "2103474979375665160",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942846033769242624/1790947084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049911161475538944/AMyDwej2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 169,
+          "like_count": 3423,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 182
+        },
+        "url": "https://t.co/4IBaUKWcaB",
+        "username": "hunhunxiaoyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2107960286279843846",
+    "created_at": "2026-10-08T02:38:17.000Z",
+    "display_text_range": [
+      13,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T03:38:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108024152976502945"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1678651719272611841",
+          "start": 0,
+          "username": "miokawa0701"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108024152976502945",
+    "in_reply_to_user_id": "1678651719272611841",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107960286279843846",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@miokawa0701 这个好玩诶，敲敲"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 27833,
+        "height": 1234,
+        "media_key": "13_2107960224996884480",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107960224996884480/img/qncoy3DjuA3GVKFL.jpg",
+        "public_metrics": {
+          "view_count": 1612
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107960224996884480/vid/avc1/1044x1234/wSfAwCTdsQTaDWoh.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107960224996884480/vid/avc1/720x850/mgeInuH3OkXsK-RH.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107960224996884480/pl/-Or0WhVHmcJlbGzS.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107960224996884480/vid/avc1/320x378/Je3XKA2qaIS0bxgC.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107960224996884480/vid/avc1/480x566/MNBDfG2I-18uXBSk.mp4"
+          }
+        ],
+        "width": 1044
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2107960286279843846",
+        "created_at": "2026-10-08T02:38:17.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T03:38:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108024152976502945"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1678651719272611841",
+              "start": 0,
+              "username": "miokawa0701"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108024152976502945",
+        "in_reply_to_user_id": "1678651719272611841",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107960286279843846",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@miokawa0701 这个好玩诶，敲敲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107960224996884480"
+          ]
+        },
+        "author_id": "1678651719272611841",
+        "conversation_id": "2107960286279843846",
+        "created_at": "2026-10-07T22:24:30.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T23:24:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107960286279843846"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/V8hwqIVqBd",
+              "end": 41,
+              "expanded_url": "https://x.com/miokawa0701/status/2107960286279843846/video/1",
+              "media_key": "13_2107960224996884480",
+              "start": 18,
+              "url": "https://t.co/V8hwqIVqBd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107960286279843846",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107960224996884480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 2592,
+          "like_count": 108,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "怎么打的小腹咚咚响爱打太鼓达人的来 https://t.co/V8hwqIVqBd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2108024152976502945",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 304,
+          "like_count": 44737,
+          "listed_count": 1,
+          "media_count": 206,
+          "tweet_count": 9845
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-11T06:26:00.000Z",
+        "description": "CN/EN ‖💜 向霓虹闪烁的神明献出拥有美貌的代价 💜‖全平台仅此账号‖不卖图包不线下‖全球随机掉落‖E杯赛博魅魔👿‖ 可爱老婆@sanwwww04‖BEST🔥@kendricklamar‖提问箱↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 65,
+                "username": "sanwwww04"
+              },
+              {
+                "end": 95,
+                "start": 81,
+                "username": "kendricklamar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/_miokawa_1",
+                "end": 23,
+                "expanded_url": "http://ngl.link/_miokawa_1",
+                "start": 0,
+                "url": "https://t.co/ToIRj75vcH"
+              }
+            ]
+          }
+        },
+        "id": "1678651719272611841",
+        "is_identity_verified": false,
+        "location": "距离你 5 m",
+        "most_recent_tweet_id": "2107960286279843846",
+        "name": "neko今天🐱什么",
+        "pinned_tweet_id": "1901950528382497105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1678651719272611841/1775062467",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039385871192100864/MoL_KDsP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94620,
+          "following_count": 599,
+          "like_count": 17108,
+          "listed_count": 130,
+          "media_count": 923,
+          "tweet_count": 4860
+        },
+        "url": "https://t.co/ToIRj75vcH",
+        "username": "miokawa0701",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

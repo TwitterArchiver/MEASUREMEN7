@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2105972302353744054",
+    "created_at": "2026-10-02T11:08:15.000Z",
+    "display_text_range": [
+      11,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T12:08:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105978160013787562"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2105658958413533185",
+          "start": 0,
+          "username": "Lapin51wl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105978160013787562",
+    "in_reply_to_user_id": "2105658958413533185",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105977225220911260",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lapin51wl 我线下社交能力为零"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2105972302353744054",
+        "created_at": "2026-10-02T11:08:15.000Z",
+        "display_text_range": [
+          11,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T12:08:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105978160013787562"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2105658958413533185",
+              "start": 0,
+              "username": "Lapin51wl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105978160013787562",
+        "in_reply_to_user_id": "2105658958413533185",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105977225220911260",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lapin51wl 我线下社交能力为零"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105658958413533185",
+        "conversation_id": "2105972302353744054",
+        "created_at": "2026-10-02T11:04:32.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T12:04:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105977225220911260"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1888239230020661248",
+              "start": 0,
+              "username": "MEASUREMEN7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105977225220911260",
+        "in_reply_to_user_id": "1888239230020661248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105972302353744054",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MEASUREMEN7 去认识一下"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2105978160013787562",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 302,
+          "like_count": 43639,
+          "listed_count": 1,
+          "media_count": 194,
+          "tweet_count": 9554
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T14:00:37.000Z",
+        "description": "isfp/2012/女 叫我琳琳就好\n第一世@Lapin5ww\n第二世@lapin4kti",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 22,
+                "username": "Lapin5ww"
+              },
+              {
+                "end": 45,
+                "start": 35,
+                "username": "lapin4kti"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lapin73768",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lapin73768",
+                "start": 0,
+                "url": "https://t.co/m84p62JZ75"
+              }
+            ]
+          }
+        },
+        "id": "2105658958413533185",
+        "is_identity_verified": false,
+        "location": "提问➡️",
+        "most_recent_tweet_id": "2105977581405368675",
+        "name": "Lapin3.0",
+        "pinned_tweet_id": "2105662145459568922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105658958413533185/1790864457",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105659309283782656/3LFoqtvX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16,
+          "following_count": 7,
+          "like_count": 18,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 26
+        },
+        "url": "https://t.co/m84p62JZ75",
+        "username": "Lapin51wl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2105551753571979518",
+    "created_at": "2026-10-01T10:00:21.000Z",
+    "display_text_range": [
+      11,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T11:00:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105598685522620834"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2095002454631038976",
+          "start": 0,
+          "username": "diwndodey"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105598685522620834",
+    "in_reply_to_user_id": "2095002454631038976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105551753571979518",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@diwndodey 第一个蛮有设计感"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1319,
+        "media_key": "3_2105551745049116672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HThsKAvbQAAmpoq.jpg",
+        "width": 1320
+      },
+      {
+        "height": 1890,
+        "media_key": "3_2105551744986124288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HThsKAgaEAAeEBb.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2105551753571979518",
+        "created_at": "2026-10-01T10:00:21.000Z",
+        "display_text_range": [
+          11,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T11:00:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105598685522620834"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2095002454631038976",
+              "start": 0,
+              "username": "diwndodey"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105598685522620834",
+        "in_reply_to_user_id": "2095002454631038976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105551753571979518",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@diwndodey 第一个蛮有设计感"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105551745049116672",
+            "3_2105551744986124288"
+          ]
+        },
+        "author_id": "2095002454631038976",
+        "conversation_id": "2105551753571979518",
+        "created_at": "2026-10-01T06:53:51.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T07:53:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105551753571979518"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/H1E5JYcifK",
+              "end": 76,
+              "expanded_url": "https://x.com/diwndodey/status/2105551753571979518/photo/1",
+              "media_key": "3_2105551745049116672",
+              "start": 53,
+              "url": "https://t.co/H1E5JYcifK"
+            },
+            {
+              "display_url": "pic.x.com/H1E5JYcifK",
+              "end": 76,
+              "expanded_url": "https://x.com/diwndodey/status/2105551753571979518/photo/1",
+              "media_key": "3_2105551744986124288",
+              "start": 53,
+              "url": "https://t.co/H1E5JYcifK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105551753571979518",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105551745049116672"
+          },
+          {
+            "media_key": "3_2105551744986124288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 720,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这两双都还不错！\n上次买的那个银色的不防滑 掉到景观池里鞋湿了之后下地铁台阶还摔了个屁股墩儿啊！😭疼死我 https://t.co/H1E5JYcifK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2105598685522620834",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 314,
+          "following_count": 298,
+          "like_count": 43256,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 9468
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-02T04:17:03.000Z",
+        "description": "不擅长鉴别伪需求",
+        "id": "2095002454631038976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105598510091624689",
+        "name": "周文卓",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095002454631038976/1790824315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099349765364580352/SAen695A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 110,
+          "following_count": 269,
+          "like_count": 2297,
+          "listed_count": 0,
+          "media_count": 187,
+          "tweet_count": 1924
+        },
+        "url": "",
+        "username": "diwndodey",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

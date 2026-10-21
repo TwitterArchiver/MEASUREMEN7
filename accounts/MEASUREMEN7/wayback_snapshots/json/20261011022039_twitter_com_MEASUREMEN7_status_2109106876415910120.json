@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2108980561457168420",
+    "created_at": "2026-10-11T02:20:39.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T03:20:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109106876415910120"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2069607275204083712",
+          "start": 0,
+          "username": "yume_2446"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109106876415910120",
+    "in_reply_to_user_id": "2069607275204083712",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108980561457168420",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yume_2446 摸摸"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2108980561457168420",
+        "created_at": "2026-10-11T02:20:39.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T03:20:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109106876415910120"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2069607275204083712",
+              "start": 0,
+              "username": "yume_2446"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109106876415910120",
+        "in_reply_to_user_id": "2069607275204083712",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108980561457168420",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yume_2446 摸摸"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2069607275204083712",
+        "conversation_id": "2108980561457168420",
+        "created_at": "2026-10-10T17:58:43.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T18:58:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108980561457168420"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108980561457168420",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 71,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我擦今天好饿吃了好多饭，哭泣了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2109106876415910120",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 310,
+          "like_count": 45155,
+          "listed_count": 1,
+          "media_count": 208,
+          "tweet_count": 9948
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-24T02:27:16.000Z",
+        "description": "我还活着，营业请去@Mememechan_3066",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 9,
+                "username": "Mememechan_3066"
+              }
+            ]
+          }
+        },
+        "id": "2069607275204083712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108980561457168420",
+        "name": "神秘生物存活中",
+        "pinned_tweet_id": "2070152361159610627",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069607275204083712/1782488575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070533226507149312/mKcRsElN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 192,
+          "following_count": 35,
+          "like_count": 180,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 59
+        },
+        "url": "",
+        "username": "yume_2446",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

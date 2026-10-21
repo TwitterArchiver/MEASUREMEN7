@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2108618829584875699",
+    "created_at": "2026-10-10T04:26:08.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T05:26:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108776067519619097"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1684933970977591296",
+          "start": 0,
+          "username": "tuNa_crying55"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108776067519619097",
+    "in_reply_to_user_id": "1684933970977591296",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108618829584875699",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tuNa_crying55 萌萌萌"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 38665,
+        "height": 1280,
+        "media_key": "13_2108618693978779648",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108618693978779648/img/XssWxT4ARND8paTg.jpg",
+        "public_metrics": {
+          "view_count": 210
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108618693978779648/vid/avc1/320x568/CkvSQ9FwyD0WWvFA.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108618693978779648/vid/avc1/480x852/vwBCiuL0ne64MXBN.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108618693978779648/vid/avc1/720x1280/0eCj5rQay1oOGE8b.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108618693978779648/pl/VpeI9R3d6dr8-E62.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2108618829584875699",
+        "created_at": "2026-10-10T04:26:08.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T05:26:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108776067519619097"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1684933970977591296",
+              "start": 0,
+              "username": "tuNa_crying55"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108776067519619097",
+        "in_reply_to_user_id": "1684933970977591296",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108618829584875699",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tuNa_crying55 萌萌萌"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108618693978779648"
+          ]
+        },
+        "author_id": "1684933970977591296",
+        "conversation_id": "2108618829584875699",
+        "created_at": "2026-10-09T18:01:19.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T19:01:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108618829584875699"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n6GZ8cfDE3",
+              "end": 32,
+              "expanded_url": "https://x.com/tuNa_crying55/status/2108618829584875699/video/1",
+              "media_key": "13_2108618693978779648",
+              "start": 9,
+              "url": "https://t.co/n6GZ8cfDE3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108618829584875699",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108618693978779648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 494,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "战战战我跳跳跳。 https://t.co/n6GZ8cfDE3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2108776067519619097",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 318,
+          "following_count": 307,
+          "like_count": 44940,
+          "listed_count": 1,
+          "media_count": 207,
+          "tweet_count": 9901
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T14:29:11.000Z",
+        "description": "我是Tuna/苦瓜｜165/86 INFP｜这里有一盒纸巾用来拭去你的悲伤｜🚮踩雷善用屏蔽｜我喜欢男的 ｜本人不对0:00-24:00发表的言论负责！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/refuu5515",
+                "end": 23,
+                "expanded_url": "https://ngl.link/refuu5515",
+                "start": 0,
+                "url": "https://t.co/ddcYCRYMbK"
+              }
+            ]
+          }
+        },
+        "id": "1684933970977591296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108757193994785097",
+        "name": "你的心绪存活千年",
+        "pinned_tweet_id": "2107200385954001259",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684933970977591296/1787453423",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107814055197216768/7wUsLMtY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2054,
+          "following_count": 177,
+          "like_count": 12576,
+          "listed_count": 11,
+          "media_count": 117,
+          "tweet_count": 960
+        },
+        "url": "https://t.co/ddcYCRYMbK",
+        "username": "tuNa_crying55",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

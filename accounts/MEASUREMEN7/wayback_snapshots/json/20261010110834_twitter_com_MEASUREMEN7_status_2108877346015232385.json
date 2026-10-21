@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2108861721071022479",
+    "created_at": "2026-10-10T11:08:34.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T12:08:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108877346015232385"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1519591038406512643",
+          "start": 0,
+          "username": "Dodot404"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108877346015232385",
+    "in_reply_to_user_id": "1519591038406512643",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108861721071022479",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dodot404 还真是"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2108861694231658496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQuiaUbQAAkTsw.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2108861721071022479",
+        "created_at": "2026-10-10T11:08:34.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T12:08:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108877346015232385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1519591038406512643",
+              "start": 0,
+              "username": "Dodot404"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108877346015232385",
+        "in_reply_to_user_id": "1519591038406512643",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108861721071022479",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dodot404 还真是"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108861694231658496"
+          ]
+        },
+        "author_id": "1519591038406512643",
+        "conversation_id": "2108861721071022479",
+        "created_at": "2026-10-10T10:06:29.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T11:06:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108861721071022479"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4JwQsjOGq0",
+              "end": 33,
+              "expanded_url": "https://x.com/Dodot404/status/2108861721071022479/photo/1",
+              "media_key": "3_2108861694231658496",
+              "start": 10,
+              "url": "https://t.co/4JwQsjOGq0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108861721071022479",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108861694231658496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 227,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "水课就这样闲的…… https://t.co/4JwQsjOGq0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2108877346015232385",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 318,
+          "following_count": 308,
+          "like_count": 45025,
+          "listed_count": 1,
+          "media_count": 208,
+          "tweet_count": 9918
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-28T08:15:24.000Z",
+        "description": "你不来找我，我就去报警。\n\n欢迎打扰～\n提问箱 https://t.co/OQS824o9Sf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/40478579/pix",
+                "end": 47,
+                "expanded_url": "https://ngl.link/40478579/pix",
+                "start": 24,
+                "url": "https://t.co/OQS824o9Sf"
+              }
+            ]
+          }
+        },
+        "id": "1519591038406512643",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108861721071022479",
+        "name": "逃离未来",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1519591038406512643/1791201860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1860618328634773504/v_2ary7E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 339,
+          "like_count": 23,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 97
+        },
+        "url": "",
+        "username": "Dodot404",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

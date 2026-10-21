@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2107843060545757601",
+    "created_at": "2026-10-07T17:13:20.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T18:13:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107881975013134592"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2103931868261568512",
+          "start": 0,
+          "username": "Beatrice3Mint5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107881975013134592",
+    "in_reply_to_user_id": "2103931868261568512",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107843060545757601",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Beatrice3Mint5 可爱啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5666,
+        "height": 1920,
+        "media_key": "13_2107843033123405824",
+        "preview_image_url": "https://pbs.twimg.com/media/HUCQEiAacAAwgXR.jpg",
+        "public_metrics": {
+          "view_count": 369
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107843033123405824/pl/1Uygr0m-iG1NbNvk.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107843033123405824/vid/avc1/320x568/cWpVme6q6LqJGy0v.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107843033123405824/vid/avc1/480x852/6F9GIH6QUtvxS73O.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107843033123405824/vid/avc1/720x1280/k0946uWqLMLqyW5A.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107843033123405824/vid/avc1/1080x1920/VnJCOMRuNG6XpUNb.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2107843060545757601",
+        "created_at": "2026-10-07T17:13:20.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T18:13:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107881975013134592"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2103931868261568512",
+              "start": 0,
+              "username": "Beatrice3Mint5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107881975013134592",
+        "in_reply_to_user_id": "2103931868261568512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107843060545757601",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Beatrice3Mint5 可爱啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107843033123405824"
+          ]
+        },
+        "author_id": "2103931868261568512",
+        "conversation_id": "2107843060545757601",
+        "created_at": "2026-10-07T14:38:42.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T15:38:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107843060545757601"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 16,
+              "start": 12,
+              "tag": "地雷系"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2mj1hoPvJT",
+              "end": 40,
+              "expanded_url": "https://x.com/Beatrice3Mint5/status/2107843060545757601/video/1",
+              "media_key": "13_2107843033123405824",
+              "start": 17,
+              "url": "https://t.co/2mj1hoPvJT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107843060545757601",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107843033123405824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 717,
+          "like_count": 58,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "刚吃完药蹦蹦跳跳 开心\n#地雷系 https://t.co/2mj1hoPvJT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2107881975013134592",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 304,
+          "like_count": 44696,
+          "listed_count": 1,
+          "media_count": 206,
+          "tweet_count": 9834
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-26T19:39:31.000Z",
+        "description": "前世@Mintink4以及@Mintink3\n165cm/40kg/重度焦虑➕重度睡眠障碍治疗中 寻回互fo中 每日关注上限了😭",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "Mintink4"
+              },
+              {
+                "end": 22,
+                "start": 13,
+                "username": "Mintink3"
+              }
+            ]
+          }
+        },
+        "id": "2103931868261568512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107844741488693482",
+        "name": "Beatrice三世",
+        "pinned_tweet_id": "2103941496517099586",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103931868261568512/1790453767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103941661198008320/kFBWbLRL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3433,
+          "following_count": 175,
+          "like_count": 689,
+          "listed_count": 3,
+          "media_count": 23,
+          "tweet_count": 93
+        },
+        "url": "",
+        "username": "Beatrice3Mint5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

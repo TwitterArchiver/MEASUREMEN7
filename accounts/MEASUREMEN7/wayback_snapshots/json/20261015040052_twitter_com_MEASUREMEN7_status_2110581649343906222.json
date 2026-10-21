@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2110581649343906222",
+    "created_at": "2026-10-15T04:00:52.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T05:00:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110581649343906222"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nebulucia/stat…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/nebulucia/status/2110522240064422181",
+          "start": 8,
+          "url": "https://t.co/Yi5jBHPoah"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110581649343906222",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110522240064422181",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不要这样吃呀… https://t.co/Yi5jBHPoah"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1584,
+        "media_key": "3_2110522232921567233",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUoUye_asAE3iYw.jpg",
+        "width": 1188
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2110581649343906222",
+        "created_at": "2026-10-15T04:00:52.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T05:00:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110581649343906222"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nebulucia/stat…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/nebulucia/status/2110522240064422181",
+              "start": 8,
+              "url": "https://t.co/Yi5jBHPoah"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110581649343906222",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110522240064422181",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不要这样吃呀… https://t.co/Yi5jBHPoah"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110522232921567233"
+          ]
+        },
+        "author_id": "759637054435110912",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2110522240064422181",
+        "created_at": "2026-10-15T00:04:48.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T01:04:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110522240064422181"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/giWXZzD0RZ",
+              "end": 40,
+              "expanded_url": "https://x.com/nebulucia/status/2110522240064422181/photo/1",
+              "media_key": "3_2110522232921567233",
+              "start": 17,
+              "url": "https://t.co/giWXZzD0RZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110522240064422181",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110522232921567233"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 473,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 26,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "早安 你們吃薯條真的不泡可樂嗎🥺 https://t.co/giWXZzD0RZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2110581649343906222",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 329,
+          "following_count": 324,
+          "like_count": 45898,
+          "listed_count": 1,
+          "media_count": 214,
+          "tweet_count": 10095
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-31T06:29:21.000Z",
+        "description": "🇦🇺校友｜資安工程師｜攝影｜旅行｜生活紀錄\n🇦🇺 Alumni｜🛡️Cyber-seco｜📷Photog｜✈️Roam\n\n在陌生的城市裡尋找熟悉的自己。",
+        "id": "759637054435110912",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2110579613269401998",
+        "name": "y.a.e🇦🇺",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/759637054435110912/1791908206",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047865620671438848/7cAzrO3T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1497,
+          "following_count": 1485,
+          "like_count": 4787,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 2878
+        },
+        "url": "",
+        "username": "nebulucia",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

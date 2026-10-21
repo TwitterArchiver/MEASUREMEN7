@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106156307443306496"
+      ],
+      "media_source_tweet_id": [
+        "2106261967673713002"
+      ]
+    },
+    "author_id": "1888239230020661248",
+    "conversation_id": "2106268426968940639",
+    "created_at": "2026-10-03T06:21:40.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T07:21:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106268426968940639"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1782645819965046784",
+          "start": 3,
+          "username": "MyBelovedOvO"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0XmYIgsDbt",
+          "end": 64,
+          "expanded_url": "https://x.com/MyBelovedOvO/status/2106261967673713002/photo/1",
+          "media_key": "3_2106156307443306496",
+          "start": 41,
+          "url": "https://t.co/0XmYIgsDbt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106268426968940639",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106156307443306496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106261967673713002",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MyBelovedOvO: 唑批坦和阿普都是好的，奥沙西畔对我效果也不错 https://t.co/0XmYIgsDbt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 369,
+        "media_key": "3_2106156307443306496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTqSALKbUAAiQZO.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106156307443306496"
+          ],
+          "media_source_tweet_id": [
+            "2106261967673713002"
+          ]
+        },
+        "author_id": "1888239230020661248",
+        "conversation_id": "2106268426968940639",
+        "created_at": "2026-10-03T06:21:40.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T07:21:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106268426968940639"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1782645819965046784",
+              "start": 3,
+              "username": "MyBelovedOvO"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0XmYIgsDbt",
+              "end": 64,
+              "expanded_url": "https://x.com/MyBelovedOvO/status/2106261967673713002/photo/1",
+              "media_key": "3_2106156307443306496",
+              "start": 41,
+              "url": "https://t.co/0XmYIgsDbt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106268426968940639",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106156307443306496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106261967673713002",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MyBelovedOvO: 唑批坦和阿普都是好的，奥沙西畔对我效果也不错 https://t.co/0XmYIgsDbt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106156307443306496"
+          ]
+        },
+        "author_id": "1782645819965046784",
+        "conversation_id": "2106261967673713002",
+        "created_at": "2026-10-03T05:56:00.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T06:56:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106261967673713002"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0XmYIgsDbt",
+              "end": 46,
+              "expanded_url": "https://x.com/MyBelovedOvO/status/2106261967673713002/photo/1",
+              "media_key": "3_2106156307443306496",
+              "start": 23,
+              "url": "https://t.co/0XmYIgsDbt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106261967673713002",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106156307443306496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "唑批坦和阿普都是好的，奥沙西畔对我效果也不错 https://t.co/0XmYIgsDbt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2106268426968940639",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 302,
+          "like_count": 43818,
+          "listed_count": 1,
+          "media_count": 194,
+          "tweet_count": 9598
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-23T05:41:10.000Z",
+        "description": "请君自便｜身份&坐标HK🇭🇰｜出厂日期2008.10.18｜精神疾病确认｜💊\n没有也不会有门槛｜请和我交朋友！求求你了！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link",
+                "end": 23,
+                "expanded_url": "https://ngl.link/",
+                "start": 0,
+                "url": "https://t.co/I4IHFhQo8j"
+              }
+            ]
+          }
+        },
+        "id": "1782645819965046784",
+        "is_identity_verified": false,
+        "location": "Causeway Bay, Hong Kong",
+        "most_recent_tweet_id": "2106267439361347942",
+        "name": "如同流星飞越山海🌟全世界最可爱的星酱",
+        "pinned_tweet_id": "2095993511200039058",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782645819965046784/1788555785",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832400418087038979/-PB1aydX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 294,
+          "following_count": 135,
+          "like_count": 1198,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 648
+        },
+        "url": "https://t.co/I4IHFhQo8j",
+        "username": "MyBelovedOvO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

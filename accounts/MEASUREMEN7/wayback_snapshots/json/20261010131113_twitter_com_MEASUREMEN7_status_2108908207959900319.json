@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2108895487009096182",
+    "created_at": "2026-10-10T13:11:13.000Z",
+    "display_text_range": [
+      16,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T14:11:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108908207959900319"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2103931868261568512",
+          "start": 0,
+          "username": "Beatrice3Mint5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108908207959900319",
+    "in_reply_to_user_id": "2103931868261568512",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108895487009096182",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Beatrice3Mint5 原来是四爱吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2108895476124880896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURNQxraEAAjscJ.jpg",
+        "width": 682
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2108895476095528960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURNQxkaMAAO2QW.jpg",
+        "width": 682
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2108895487009096182",
+        "created_at": "2026-10-10T13:11:13.000Z",
+        "display_text_range": [
+          16,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T14:11:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108908207959900319"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2103931868261568512",
+              "start": 0,
+              "username": "Beatrice3Mint5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108908207959900319",
+        "in_reply_to_user_id": "2103931868261568512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108895487009096182",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Beatrice3Mint5 原来是四爱吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108895476124880896",
+            "3_2108895476095528960"
+          ]
+        },
+        "author_id": "2103931868261568512",
+        "conversation_id": "2108895487009096182",
+        "created_at": "2026-10-10T12:20:40.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T13:20:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108895487009096182"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 10,
+              "tag": "地雷系"
+            },
+            {
+              "end": 19,
+              "start": 16,
+              "tag": "4i"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qSplnpOjOq",
+              "end": 43,
+              "expanded_url": "https://x.com/Beatrice3Mint5/status/2108895487009096182/photo/1",
+              "media_key": "3_2108895476124880896",
+              "start": 20,
+              "url": "https://t.co/qSplnpOjOq"
+            },
+            {
+              "display_url": "pic.x.com/qSplnpOjOq",
+              "end": 43,
+              "expanded_url": "https://x.com/Beatrice3Mint5/status/2108895487009096182/photo/1",
+              "media_key": "3_2108895476095528960",
+              "start": 20,
+              "url": "https://t.co/qSplnpOjOq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108895487009096182",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108895476124880896"
+          },
+          {
+            "media_key": "3_2108895476095528960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 325,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "All Black\n#地雷系  #4i https://t.co/qSplnpOjOq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2108908207959900319",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 308,
+          "like_count": 45079,
+          "listed_count": 1,
+          "media_count": 208,
+          "tweet_count": 9927
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-26T19:39:31.000Z",
+        "description": "前世@Mintink4以及@Mintink3\n166cm/40kg/重度焦虑➕重度睡眠障碍治疗中 互fo私",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "Mintink4"
+              },
+              {
+                "end": 22,
+                "start": 13,
+                "username": "Mintink3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+GWs1Kp_yEDAyY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+GWs1Kp_yEDAyYzc9",
+                "start": 0,
+                "url": "https://t.co/XEbGZfBiDY"
+              }
+            ]
+          }
+        },
+        "id": "2103931868261568512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108896015747256606",
+        "name": "Beatrice三世",
+        "pinned_tweet_id": "2103941496517099586",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103931868261568512/1790453767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103941661198008320/kFBWbLRL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3428,
+          "following_count": 187,
+          "like_count": 781,
+          "listed_count": 3,
+          "media_count": 27,
+          "tweet_count": 117
+        },
+        "url": "https://t.co/XEbGZfBiDY",
+        "username": "Beatrice3Mint5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2107461079358177280",
+        "3_2107461079349817344"
+      ]
+    },
+    "author_id": "1888239230020661248",
+    "conversation_id": "2107461498859884590",
+    "created_at": "2026-10-06T13:22:30.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T14:22:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107461498859884590"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/z3bO9rJbt9",
+          "end": 31,
+          "expanded_url": "https://x.com/MEASUREMEN7/status/2107461498859884590/video/1",
+          "media_key": "13_2107461079358177280",
+          "start": 8,
+          "url": "https://t.co/z3bO9rJbt9"
+        },
+        {
+          "display_url": "pic.x.com/z3bO9rJbt9",
+          "end": 31,
+          "expanded_url": "https://x.com/MEASUREMEN7/status/2107461498859884590/video/1",
+          "media_key": "3_2107461079349817344",
+          "start": 8,
+          "url": "https://t.co/z3bO9rJbt9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107461498859884590",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2107461079358177280"
+      },
+      {
+        "media_key": "3_2107461079349817344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "给我死在回忆里 https://t.co/z3bO9rJbt9"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16933,
+        "height": 1280,
+        "media_key": "13_2107461079358177280",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107461079358177280/img/xLRWZ6Pwf7HJgIE9.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107461079358177280/vid/avc1/320x568/xb0teVlHvQNNhBbB.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107461079358177280/vid/avc1/480x852/HDDUNF60WipSYw-m.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107461079358177280/vid/avc1/720x1280/23jCRQfmyE8MSkoz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107461079358177280/pl/ruMK8egqEcQjL6uj.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2107461079349817344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT80r5SbcAADQ3x.jpg",
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107461079358177280",
+            "3_2107461079349817344"
+          ]
+        },
+        "author_id": "1888239230020661248",
+        "conversation_id": "2107461498859884590",
+        "created_at": "2026-10-06T13:22:30.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T14:22:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107461498859884590"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/z3bO9rJbt9",
+              "end": 31,
+              "expanded_url": "https://x.com/MEASUREMEN7/status/2107461498859884590/video/1",
+              "media_key": "13_2107461079358177280",
+              "start": 8,
+              "url": "https://t.co/z3bO9rJbt9"
+            },
+            {
+              "display_url": "pic.x.com/z3bO9rJbt9",
+              "end": 31,
+              "expanded_url": "https://x.com/MEASUREMEN7/status/2107461498859884590/video/1",
+              "media_key": "3_2107461079349817344",
+              "start": 8,
+              "url": "https://t.co/z3bO9rJbt9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107461498859884590",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107461079358177280"
+          },
+          {
+            "media_key": "3_2107461079349817344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "给我死在回忆里 https://t.co/z3bO9rJbt9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2107461498859884590",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 304,
+          "like_count": 44534,
+          "listed_count": 1,
+          "media_count": 205,
+          "tweet_count": 9800
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

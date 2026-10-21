@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2108862025791418608",
+    "created_at": "2026-10-10T11:05:20.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T12:05:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108876531682750908"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1942846033769242624",
+          "start": 0,
+          "username": "rainyuuu17"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108876531682750908",
+    "in_reply_to_user_id": "1942846033769242624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108862133018763559",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rainyuuu17 怎么还有课"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2108862025791418608",
+        "created_at": "2026-10-10T11:05:20.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T12:05:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108876531682750908"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1942846033769242624",
+              "start": 0,
+              "username": "rainyuuu17"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108876531682750908",
+        "in_reply_to_user_id": "1942846033769242624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108862133018763559",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rainyuuu17 怎么还有课"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942846033769242624",
+        "conversation_id": "2108862025791418608",
+        "created_at": "2026-10-10T10:08:07.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T11:08:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108862133018763559"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108862133018763559",
+        "in_reply_to_user_id": "1942846033769242624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108862025791418608",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "然后我等下还要上两个半小时课"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2108876531682750908",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 318,
+          "following_count": 307,
+          "like_count": 45015,
+          "listed_count": 1,
+          "media_count": 208,
+          "tweet_count": 9915
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-09T07:19:33.000Z",
+        "description": "一个低精力人类。\n09 摩羯 双性恋",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "icity.ly/u/rain_yu7",
+                "end": 23,
+                "expanded_url": "http://icity.ly/u/rain_yu7",
+                "start": 0,
+                "url": "https://t.co/4IBaUKWcaB"
+              }
+            ]
+          }
+        },
+        "id": "1942846033769242624",
+        "is_identity_verified": false,
+        "location": "文明绿色健康上网心理脆弱不要骚扰我",
+        "most_recent_tweet_id": "2108862755638005923",
+        "name": "世界是为你才变的吗",
+        "pinned_tweet_id": "2107489175767515318",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942846033769242624/1791307064",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049911161475538944/AMyDwej2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 267,
+          "following_count": 173,
+          "like_count": 3465,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 206
+        },
+        "url": "https://t.co/4IBaUKWcaB",
+        "username": "rainyuuu17",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

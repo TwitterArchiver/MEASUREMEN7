@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2106265283648442832",
+    "created_at": "2026-10-03T06:16:07.000Z",
+    "display_text_range": [
+      14,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T07:16:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106267031926607995"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1942846033769242624",
+          "start": 0,
+          "username": "hunhunxiaoyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106267031926607995",
+    "in_reply_to_user_id": "1942846033769242624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106265283648442832",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hunhunxiaoyu 尽力而为吧，稍微让她倾诉一下或许就好了，想要帮助更多实在太困难了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2106265283648442832",
+        "created_at": "2026-10-03T06:16:07.000Z",
+        "display_text_range": [
+          14,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T07:16:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106267031926607995"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1942846033769242624",
+              "start": 0,
+              "username": "hunhunxiaoyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106267031926607995",
+        "in_reply_to_user_id": "1942846033769242624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106265283648442832",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hunhunxiaoyu 尽力而为吧，稍微让她倾诉一下或许就好了，想要帮助更多实在太困难了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942846033769242624",
+        "conversation_id": "2106265283648442832",
+        "created_at": "2026-10-03T06:09:10.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T07:09:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106265283648442832"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106265283648442832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "额万能的推啊谁能告诉我该怎么做。朋友上初中的表妹抑郁症和父母吵架离家出走了来找我朋友。我朋友现在很尴尬等着我去拯救她。该怎么样开导这个表妹呢。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2106267031926607995",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 302,
+          "like_count": 43811,
+          "listed_count": 1,
+          "media_count": 194,
+          "tweet_count": 9595
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-09T07:19:33.000Z",
+        "description": "一个低精力人类。\n09 摩羯 双性恋",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "icity.ly/u/rain_yu7",
+                "end": 23,
+                "expanded_url": "http://icity.ly/u/rain_yu7",
+                "start": 0,
+                "url": "https://t.co/4IBaUKWcaB"
+              }
+            ]
+          }
+        },
+        "id": "1942846033769242624",
+        "is_identity_verified": false,
+        "location": "文明绿色健康上网心理脆弱不要骚扰我",
+        "most_recent_tweet_id": "2106265562510917908",
+        "name": "世界是为你才变的吗",
+        "pinned_tweet_id": "2030243403292934204",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942846033769242624/1790947084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049911161475538944/AMyDwej2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48,
+          "following_count": 164,
+          "like_count": 3227,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 160
+        },
+        "url": "https://t.co/4IBaUKWcaB",
+        "username": "hunhunxiaoyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

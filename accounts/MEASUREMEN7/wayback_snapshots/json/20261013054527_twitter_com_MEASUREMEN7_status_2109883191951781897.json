@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1888239230020661248",
+    "conversation_id": "2109824053607530698",
+    "created_at": "2026-10-13T05:45:27.000Z",
+    "display_text_range": [
+      11,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T06:45:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109883191951781897"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2109664797616922624",
+          "start": 0,
+          "username": "konakoaaa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109883191951781897",
+    "in_reply_to_user_id": "2109664797616922624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109824053607530698",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@konakoaaa 炸玉怎么已经被人机占领评论区了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "conversation_id": "2109824053607530698",
+        "created_at": "2026-10-13T05:45:27.000Z",
+        "display_text_range": [
+          11,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:45:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109883191951781897"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2109664797616922624",
+              "start": 0,
+              "username": "konakoaaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109883191951781897",
+        "in_reply_to_user_id": "2109664797616922624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109824053607530698",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@konakoaaa 炸玉怎么已经被人机占领评论区了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109664797616922624",
+        "conversation_id": "2109824053607530698",
+        "created_at": "2026-10-13T01:50:27.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T02:50:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109824053607530698"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109824053607530698",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 216,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我好崩啊小号登不上了昨晚发的所有脑残内容都删不了了好无奈好无奈😰"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "我是男生。讨厌自己。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lin123456",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lin123456",
+                "start": 0,
+                "url": "https://t.co/8PaLzAijQ4"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2109883191951781897",
+        "name": "度量衡",
+        "pinned_tweet_id": "2088832887764504602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 326,
+          "following_count": 322,
+          "like_count": 45487,
+          "listed_count": 1,
+          "media_count": 209,
+          "tweet_count": 10014
+        },
+        "url": "https://t.co/8PaLzAijQ4",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-12T15:19:09.000Z",
+        "description": "我喜欢数字8",
+        "id": "2109664797616922624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109867754069410199",
+        "name": "炸玉/.＼代目",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109664797616922624/1791818428",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109665346114424832/62CjYBtO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 24,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 13
+        },
+        "url": "",
+        "username": "konakoaaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
